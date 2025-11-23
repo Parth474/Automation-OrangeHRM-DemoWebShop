@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="24" passed="19" failed="4" skipped="1">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-23T14:33:03 IST" name="Suite" finished-at="2025-11-23T14:41:04 IST" duration-ms="480817">
+    <groups>
+    </groups>
+    <test started-at="2025-11-23T14:33:03 IST" name="OrangeHRM Tests" finished-at="2025-11-23T14:36:43 IST" duration-ms="220544">
+      <class name="OrangeHRM.VerifyLeave">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.VerifyLeave@20d525]" started-at="2025-11-23T14:36:02 IST" name="setUp" finished-at="2025-11-23T14:36:27 IST" duration-ms="24713" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="applyLeaveAsEmployee()[pri:1, instance:OrangeHRM.VerifyLeave@20d525]" started-at="2025-11-23T14:36:27 IST" name="applyLeaveAsEmployee" finished-at="2025-11-23T14:36:43 IST" duration-ms="16415" status="SKIP">
+          <exception class="org.testng.SkipException">
+            <message>
+              <![CDATA[Skipping test as there are no leave types available.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.testng.SkipException: Skipping test as there are no leave types available.
+at OrangeHRM.VerifyLeave.applyLeaveAsEmployee(VerifyLeave.java:32)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.testng.SkipException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- applyLeaveAsEmployee -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.VerifyLeave@20d525]" started-at="2025-11-23T14:36:43 IST" name="tearDown" finished-at="2025-11-23T14:36:43 IST" duration-ms="247" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=applyLeaveAsEmployee status=SKIP method=VerifyLeave.applyLeaveAsEmployee()[pri:1, instance:OrangeHRM.VerifyLeave@20d525] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRM.VerifyLeave -->
+      <class name="OrangeHRM.loginFlow">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:34:43 IST" name="setUp" finished-at="2025-11-23T14:34:52 IST" duration-ms="9185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Login()[pri:1, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:34:52 IST" name="Login" finished-at="2025-11-23T14:35:01 IST" duration-ms="8450" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:35:01 IST" name="tearDown" finished-at="2025-11-23T14:35:01 IST" duration-ms="373" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Login status=SUCCESS method=loginFlow.Login()[pri:1, instance:OrangeHRM.loginFlow@37ceb1df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:35:01 IST" name="setUp" finished-at="2025-11-23T14:35:07 IST" duration-ms="5861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLogin()[pri:2, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:35:07 IST" name="invalidLogin" finished-at="2025-11-23T14:35:14 IST" duration-ms="7319" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.loginFlow@37ceb1df]" started-at="2025-11-23T14:35:14 IST" name="tearDown" finished-at="2025-11-23T14:35:15 IST" duration-ms="420" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=invalidLogin status=SUCCESS method=loginFlow.invalidLogin()[pri:2, instance:OrangeHRM.loginFlow@37ceb1df] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRM.loginFlow -->
+      <class name="OrangeHRM.InvalidEmployee">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.InvalidEmployee@70325e14]" started-at="2025-11-23T14:34:16 IST" name="setUp" finished-at="2025-11-23T14:34:24 IST" duration-ms="7962" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="SearchNonExistEmp()[pri:1, instance:OrangeHRM.InvalidEmployee@70325e14]" started-at="2025-11-23T14:34:24 IST" name="SearchNonExistEmp" finished-at="2025-11-23T14:34:42 IST" duration-ms="18716" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchNonExistEmp -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.InvalidEmployee@70325e14]" started-at="2025-11-23T14:34:42 IST" name="tearDown" finished-at="2025-11-23T14:34:43 IST" duration-ms="611" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=SearchNonExistEmp status=SUCCESS method=InvalidEmployee.SearchNonExistEmp()[pri:1, instance:OrangeHRM.InvalidEmployee@70325e14] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRM.InvalidEmployee -->
+      <class name="OrangeHRM.VerifyEmployee">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.VerifyEmployee@7c9d8e2]" started-at="2025-11-23T14:35:15 IST" name="setUp" finished-at="2025-11-23T14:35:26 IST" duration-ms="10980" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="addAndVerifyEmployee()[pri:1, instance:OrangeHRM.VerifyEmployee@7c9d8e2]" started-at="2025-11-23T14:35:26 IST" name="addAndVerifyEmployee" finished-at="2025-11-23T14:36:02 IST" duration-ms="36176" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addAndVerifyEmployee -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.VerifyEmployee@7c9d8e2]" started-at="2025-11-23T14:36:02 IST" name="tearDown" finished-at="2025-11-23T14:36:02 IST" duration-ms="360" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=addAndVerifyEmployee status=SUCCESS method=VerifyEmployee.addAndVerifyEmployee()[pri:1, instance:OrangeHRM.VerifyEmployee@7c9d8e2] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRM.VerifyEmployee -->
+      <class name="OrangeHRM.deleteEmpAndVerify">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:OrangeHRM.deleteEmpAndVerify@179ece50]" started-at="2025-11-23T14:33:03 IST" name="setUp" finished-at="2025-11-23T14:33:58 IST" duration-ms="54723" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="DeleteVerify()[pri:1, instance:OrangeHRM.deleteEmpAndVerify@179ece50]" started-at="2025-11-23T14:33:58 IST" name="DeleteVerify" finished-at="2025-11-23T14:34:15 IST" duration-ms="17338" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- DeleteVerify -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:OrangeHRM.deleteEmpAndVerify@179ece50]" started-at="2025-11-23T14:34:15 IST" name="tearDown" finished-at="2025-11-23T14:34:16 IST" duration-ms="614" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=DeleteVerify status=SUCCESS method=deleteEmpAndVerify.DeleteVerify()[pri:1, instance:OrangeHRM.deleteEmpAndVerify@179ece50] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- OrangeHRM.deleteEmpAndVerify -->
+    </test> <!-- OrangeHRM Tests -->
+    <test started-at="2025-11-23T14:36:43 IST" name="Demo Web Shop Test" finished-at="2025-11-23T14:41:04 IST" duration-ms="260239">
+      <class name="DemoWebShop_Tests.NewsletterSubscription">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.NewsletterSubscription@7c1e2a9e]" started-at="2025-11-23T14:40:27 IST" name="setUp" finished-at="2025-11-23T14:40:34 IST" duration-ms="7137" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="subscribeWithValidEmail()[pri:1, instance:DemoWebShop_Tests.NewsletterSubscription@7c1e2a9e]" started-at="2025-11-23T14:40:34 IST" name="subscribeWithValidEmail" finished-at="2025-11-23T14:40:36 IST" duration-ms="2284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subscribeWithValidEmail -->
+        <test-method signature="subscribeWithExistingEmail()[pri:2, instance:DemoWebShop_Tests.NewsletterSubscription@7c1e2a9e]" started-at="2025-11-23T14:40:36 IST" name="subscribeWithExistingEmail" finished-at="2025-11-23T14:40:38 IST" depends-on-methods="DemoWebShop_Tests.NewsletterSubscription.subscribeWithValidEmail" duration-ms="1299" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Expected error message for existing email not shown! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Expected error message for existing email not shown! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at DemoWebShop_Tests.NewsletterSubscription.subscribeWithExistingEmail(NewsletterSubscription.java:69)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- subscribeWithExistingEmail -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:DemoWebShop_Tests.NewsletterSubscription@7c1e2a9e]" started-at="2025-11-23T14:40:38 IST" name="tearDown" finished-at="2025-11-23T14:40:38 IST" duration-ms="152" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DemoWebShop_Tests.NewsletterSubscription -->
+      <class name="DemoWebShop_Tests.WishList">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:DemoWebShop_Tests.WishList@5609159b]" started-at="2025-11-23T14:38:25 IST" name="Launch" finished-at="2025-11-23T14:38:44 IST" duration-ms="19618" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="addItemToWishlist()[pri:1, instance:DemoWebShop_Tests.WishList@5609159b]" started-at="2025-11-23T14:38:44 IST" name="addItemToWishlist" finished-at="2025-11-23T14:38:51 IST" duration-ms="6460" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[❌ Wishlist button not found for this product.]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ❌ Wishlist button not found for this product.
+at org.testng.Assert.fail(Assert.java:111)
+at DemoWebShop_Tests.WishList.addItemToWishlist(WishList.java:58)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addItemToWishlist -->
+        <test-method signature="RemoveWishlist()[pri:2, instance:DemoWebShop_Tests.WishList@5609159b]" started-at="2025-11-23T14:38:51 IST" name="RemoveWishlist" finished-at="2025-11-23T14:38:56 IST" duration-ms="5381" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RemoveWishlist -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:DemoWebShop_Tests.WishList@5609159b]" started-at="2025-11-23T14:38:56 IST" name="exit" finished-at="2025-11-23T14:38:57 IST" duration-ms="214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- DemoWebShop_Tests.WishList -->
+      <class name="DemoWebShop_Tests.AddToCart">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:DemoWebShop_Tests.AddToCart@fa36558]" started-at="2025-11-23T14:40:38 IST" name="Launch" finished-at="2025-11-23T14:40:57 IST" duration-ms="19009" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="AddingToCart()[pri:1, instance:DemoWebShop_Tests.AddToCart@fa36558]" started-at="2025-11-23T14:40:57 IST" name="AddingToCart" finished-at="2025-11-23T14:41:01 IST" duration-ms="4350" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddingToCart -->
+        <test-method signature="ProductRemove()[pri:2, instance:DemoWebShop_Tests.AddToCart@fa36558]" started-at="2025-11-23T14:41:01 IST" name="ProductRemove" finished-at="2025-11-23T14:41:04 IST" duration-ms="2253" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProductRemove -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:DemoWebShop_Tests.AddToCart@fa36558]" started-at="2025-11-23T14:41:04 IST" name="exit" finished-at="2025-11-23T14:41:04 IST" duration-ms="164" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- DemoWebShop_Tests.AddToCart -->
+      <class name="DemoWebShop_Tests.RegisterLogin">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.RegisterLogin@68567e20]" started-at="2025-11-23T14:39:22 IST" name="setUp" finished-at="2025-11-23T14:39:26 IST" duration-ms="3466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="RegisterAndLogin()[pri:1, instance:DemoWebShop_Tests.RegisterLogin@68567e20]" started-at="2025-11-23T14:39:26 IST" name="RegisterAndLogin" finished-at="2025-11-23T14:39:39 IST" duration-ms="13637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- RegisterAndLogin -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.RegisterLogin@68567e20]" started-at="2025-11-23T14:39:39 IST" name="tearDown" finished-at="2025-11-23T14:39:40 IST" duration-ms="449" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=RegisterAndLogin status=SUCCESS method=RegisterLogin.RegisterAndLogin()[pri:1, instance:DemoWebShop_Tests.RegisterLogin@68567e20] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DemoWebShop_Tests.RegisterLogin -->
+      <class name="DemoWebShop_Tests.RegistrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:DemoWebShop_Tests.RegistrationTest@17a7f733]" started-at="2025-11-23T14:39:10 IST" name="setup" finished-at="2025-11-23T14:39:13 IST" duration-ms="3470" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="registration()[pri:1, instance:DemoWebShop_Tests.RegistrationTest@17a7f733]" started-at="2025-11-23T14:39:13 IST" name="registration" finished-at="2025-11-23T14:39:19 IST" duration-ms="5982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registration -->
+        <test-method signature="reRegisted()[pri:2, instance:DemoWebShop_Tests.RegistrationTest@17a7f733]" started-at="2025-11-23T14:39:19 IST" name="reRegisted" finished-at="2025-11-23T14:39:22 IST" duration-ms="3054" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- reRegisted -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:DemoWebShop_Tests.RegistrationTest@17a7f733]" started-at="2025-11-23T14:39:22 IST" name="exit" finished-at="2025-11-23T14:39:22 IST" duration-ms="280" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- DemoWebShop_Tests.RegistrationTest -->
+      <class name="DemoWebShop_Tests.LoginLogout">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:39:40 IST" name="setUp" finished-at="2025-11-23T14:39:54 IST" duration-ms="13979" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ValidLoginFlow()[pri:1, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:39:54 IST" name="ValidLoginFlow" finished-at="2025-11-23T14:40:05 IST" duration-ms="10790" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ValidLoginFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:40:05 IST" name="tearDown" finished-at="2025-11-23T14:40:05 IST" duration-ms="400" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ValidLoginFlow status=SUCCESS method=LoginLogout.ValidLoginFlow()[pri:1, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:40:05 IST" name="setUp" finished-at="2025-11-23T14:40:14 IST" duration-ms="8565" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="InvalidLoginFlow()[pri:2, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:40:14 IST" name="InvalidLoginFlow" finished-at="2025-11-23T14:40:16 IST" duration-ms="2096" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvalidLoginFlow -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c]" started-at="2025-11-23T14:40:16 IST" name="tearDown" finished-at="2025-11-23T14:40:16 IST" duration-ms="415" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=InvalidLoginFlow status=SUCCESS method=LoginLogout.InvalidLoginFlow()[pri:2, instance:DemoWebShop_Tests.LoginLogout@76ed1b7c] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DemoWebShop_Tests.LoginLogout -->
+      <class name="DemoWebShop_Tests.SearchProduct">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:DemoWebShop_Tests.SearchProduct@11fc564b]" started-at="2025-11-23T14:40:16 IST" name="Launch" finished-at="2025-11-23T14:40:24 IST" duration-ms="8039" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="SearchProduct()[pri:1, instance:DemoWebShop_Tests.SearchProduct@11fc564b]" started-at="2025-11-23T14:40:24 IST" name="SearchProduct" finished-at="2025-11-23T14:40:26 IST" duration-ms="1453" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchProduct -->
+        <test-method signature="InvalidProduct()[pri:2, instance:DemoWebShop_Tests.SearchProduct@11fc564b]" started-at="2025-11-23T14:40:26 IST" name="InvalidProduct" finished-at="2025-11-23T14:40:27 IST" duration-ms="1209" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- InvalidProduct -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:DemoWebShop_Tests.SearchProduct@11fc564b]" started-at="2025-11-23T14:40:27 IST" name="exit" finished-at="2025-11-23T14:40:27 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- DemoWebShop_Tests.SearchProduct -->
+      <class name="DemoWebShop_Tests.CheckoutFlow">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:36:43 IST" name="setUp" finished-at="2025-11-23T14:36:49 IST" duration-ms="5170" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="Login()[pri:1, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:36:49 IST" name="Login" finished-at="2025-11-23T14:37:05 IST" duration-ms="16004" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Login -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:37:05 IST" name="tearDown" finished-at="2025-11-23T14:37:05 IST" duration-ms="412" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Login status=SUCCESS method=CheckoutFlow.Login()[pri:1, instance:DemoWebShop_Tests.CheckoutFlow@57250572] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:37:05 IST" name="setUp" finished-at="2025-11-23T14:37:43 IST" duration-ms="38154" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="ProducttoCart()[pri:2, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:37:43 IST" name="ProducttoCart" finished-at="2025-11-23T14:37:52 IST" duration-ms="9018" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ProducttoCart -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:37:52 IST" name="tearDown" finished-at="2025-11-23T14:37:53 IST" duration-ms="418" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=ProducttoCart status=SUCCESS method=CheckoutFlow.ProducttoCart()[pri:2, instance:DemoWebShop_Tests.CheckoutFlow@57250572] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:37:53 IST" name="setUp" finished-at="2025-11-23T14:38:13 IST" duration-ms="20786" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="CheckOut()[pri:3, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:38:13 IST" name="CheckOut" finished-at="2025-11-23T14:38:24 IST" duration-ms="11040" status="FAIL">
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.id: termsofservice (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\parth\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55667}, goog:processID: 1232, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55667/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 897910835730274b2cc7af0524b66c3e]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.id: termsofservice (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.25.0', revision: '8a8aea2337'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.7'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.163, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\parth\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:55667}, goog:processID: 1232, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:55667/devtoo..., se:cdpVersion: 142.0.7444.163, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 897910835730274b2cc7af0524b66c3e
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at DemoWebShop_Tests.CheckoutFlow.CheckOut(CheckoutFlow.java:76)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- CheckOut -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:DemoWebShop_Tests.CheckoutFlow@57250572]" started-at="2025-11-23T14:38:24 IST" name="tearDown" finished-at="2025-11-23T14:38:25 IST" duration-ms="362" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=CheckOut status=FAILURE method=CheckoutFlow.CheckOut()[pri:3, instance:DemoWebShop_Tests.CheckoutFlow@57250572] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- DemoWebShop_Tests.CheckoutFlow -->
+      <class name="DemoWebShop_Tests.Filters">
+        <test-method is-config="true" signature="Launch()[pri:0, instance:DemoWebShop_Tests.Filters@2118cddf]" started-at="2025-11-23T14:38:57 IST" name="Launch" finished-at="2025-11-23T14:39:05 IST" duration-ms="8241" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Launch -->
+        <test-method signature="verifyCategoryFilter()[pri:1, instance:DemoWebShop_Tests.Filters@2118cddf]" started-at="2025-11-23T14:39:05 IST" name="verifyCategoryFilter" finished-at="2025-11-23T14:39:06 IST" duration-ms="1444" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Wrong category loaded! expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Wrong category loaded! expected [true] but found [false]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertTrue(Assert.java:57)
+at DemoWebShop_Tests.Filters.verifyCategoryFilter(Filters.java:45)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryFilter -->
+        <test-method signature="SortFilter()[pri:2, instance:DemoWebShop_Tests.Filters@2118cddf]" started-at="2025-11-23T14:39:06 IST" name="SortFilter" finished-at="2025-11-23T14:39:09 IST" duration-ms="3188" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SortFilter -->
+        <test-method is-config="true" signature="exit()[pri:0, instance:DemoWebShop_Tests.Filters@2118cddf]" started-at="2025-11-23T14:39:09 IST" name="exit" finished-at="2025-11-23T14:39:10 IST" duration-ms="178" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- exit -->
+      </class> <!-- DemoWebShop_Tests.Filters -->
+    </test> <!-- Demo Web Shop Test -->
+  </suite> <!-- Suite -->
+</testng-results>
